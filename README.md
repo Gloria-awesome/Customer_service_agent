@@ -2,7 +2,7 @@
 
 ## 1. 项目简介
 
-After_sales_Pilot 面向电商售后咨询。消费者一句“定制马克杯过了 7 天，但有质量问题还能退吗？”同时涉及商品类型、退货时限和质量问题，单条 FAQ 很难覆盖。项目用 Python 和 LangGraph 编排检索增强生成（RAG）与工具调用：政策问题查条款、缺少依据时补查，订单和物流问题查业务记录，生成后核对事实，减少重复人工核查和无依据的承诺。可以先体验[消费者端 Demo](https://gloria-awesome.github.io/Customer_service_agent/demo/index.html?v=d3d3cf6) 和[商家工作台 Demo](https://gloria-awesome.github.io/Customer_service_agent/demo/index.html#dashboard)。两个页面共享浏览器内的演示数据；在线模型和真实订单接口属于后端链路。
+After_sales_Pilot 面向电商售后咨询。消费者一句“定制马克杯过了 7 天，但有质量问题还能退吗？”同时涉及商品类型、退货时限和质量问题，单条 FAQ 很难覆盖。项目用 Python 和 LangGraph 编排检索增强生成（RAG）与工具调用：政策问题查条款、缺少依据时补查，订单和物流问题查业务记录，生成后核对事实，减少重复人工核查和无依据的承诺。可以先体验[消费者端 Demo](https://gloria-awesome.github.io/Customer_service_workflow/demo/index.html) 和[商家工作台 Demo](https://gloria-awesome.github.io/Customer_service_workflow/demo/index.html#dashboard)。两个页面共享浏览器内的演示数据；在线模型和真实订单接口属于后端链路。
 
 C端页面demo：
 <img width="1106" height="571" alt="image" src="https://github.com/user-attachments/assets/3127cfdf-3dfd-4092-b84b-df6d0d1d8227" />
